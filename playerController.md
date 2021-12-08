@@ -1,1 +1,0 @@
-Tells player what game object it is. Initiates everything that player can do and also what player has: movement, movement speed, creating and giving direction to move bullets when player shoots, Movement controls are defined here, player getting hit by enemy bullets is tracked, player health is tracked here and when player dies special canvas is called.
