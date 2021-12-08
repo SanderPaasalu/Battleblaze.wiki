@@ -28,3 +28,7 @@ enemyController
 Deals with enemy bullet movement, direction where it moves and making bullet invisible when it hits player or is out of view screen.
 ### PlayerBullet
 Deals with player bullet movement, direction where it moves and making bullet invisible when it hits player or is out of view screen.
+### Restart_level
+Restarts level after player has died and clicked start again
+### rotate
+Deals with general rotation. right now not working
