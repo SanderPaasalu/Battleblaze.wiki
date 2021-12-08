@@ -4,4 +4,8 @@ Tells player what game object it is. Initiates everything that player can do and
 ## enemyController
 Defines enemy, enemy health, cooldown between shots and bullets shot by enemy, where they are being shot towards(Player). When enemy gets hit  it is tracked and when health reaches 0 enemy gameobject is destroyed and GetDead from DeadEnemies is called.
 # Models
+### enemies
+Supposed to contain info about diffrent enemy types, right now empty - as of 08/12/21
+### Score
+Calculates score in background according to killed enemies, tracks current supplies(get more by killing enemies) and when player dies will add remaining supplies to that.
 ## Scripts
