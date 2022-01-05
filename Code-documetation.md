@@ -10,12 +10,12 @@ Defines enemy, enemy health, cooldown between shots and bullets shot by enemy, w
 * Unity
 * EnemyBullet
 # Models
-### enemies
+## enemies
 Supposed to contain info about diffrent enemy types, right now empty - as of 08/12/21
-### Score
+## Score
 Calculates score in background according to killed enemies, tracks current supplies(get more by killing enemies) and when player dies will add remaining supplies to that.
 Depends on DeadEnemies
-### Player
+## Player
 Sets some base values for player like health, shield and is responsible for keeping eye on supplies and xp
 ## Scripts
 ### HealthBarHandler
@@ -45,3 +45,4 @@ Just a mandatory list of all the menus.
 Responsible for opening opening upgrade menu and it's functionality.
 #### Dependencies
 * MenuManager
+### Hud
