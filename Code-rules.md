@@ -1,4 +1,4 @@
 # Naming rules
 * Classes - FullCamelCase
-* Functions - camelCase
+* Functions - FullCamelCase
 * variables - camelCase
