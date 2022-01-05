@@ -15,20 +15,33 @@ Supposed to contain info about diffrent enemy types, right now empty - as of 08/
 ### Score
 Calculates score in background according to killed enemies, tracks current supplies(get more by killing enemies) and when player dies will add remaining supplies to that.
 Depends on DeadEnemies
+### Player
+Sets some base values for player like health, shield and is responsible for keeping eye on supplies and xp
 ## Scripts
 ### HealthBarHandler
 Deals with showing health bar, making health bar smaller when health is lost and is basis for health in playerController
 ### DeadEnemies
 When enemy is killed GetDead is called(in enemyController) and EnemiesKilled count is increased.
 ### enemyBehavoiur
-At this moment nothing. Supposed to deal with diffrent enemy types diffrent behavoiurs.
+At this moment nothing. Supposed to deal with diffrent enemy types different behaviours.
 #### Requires to function
 enemyController
 ### EnemyBullet
 Deals with enemy bullet movement, direction where it moves and making bullet invisible when it hits player or is out of view screen.
 ### PlayerBullet
 Deals with player bullet movement, direction where it moves and making bullet invisible when it hits player or is out of view screen.
-### Restart_level
-Restarts level after player has died and clicked start again
+### GameOver
+Displays game over screen with score after players health reaches 0.
+Restarts level after player has died and clicked start again.
 ### rotate
 Deals with general rotation. right now not working
+### LVLUp
+Reponsible for keeping track of current number of skillpoints and upgrade level of damage, speed, health, shield.
+### MenuManager
+Responsible for changing of the menus when other requirements for that are met.
+### Menu
+Just a mandatory list of all the menus.
+### Upgrades
+Responsible for opening opening upgrade menu and it's functionality.
+#### Dependencies
+* MenuManager
