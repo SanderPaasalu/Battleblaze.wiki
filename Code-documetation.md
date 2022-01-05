@@ -1,4 +1,4 @@
-# Controllers
+# Controllers(Folder)
 ## playerController
 Tells player what game object it is. Initiates everything that player can do and also what player has: movement, movement speed, creating and giving direction to move bullets when player shoots, Movement controls are defined here, player getting hit by enemy bullets is tracked, player health is tracked here and when player dies special canvas is called.
 ### Dependences
@@ -9,7 +9,7 @@ Defines enemy, enemy health, cooldown between shots and bullets shot by enemy, w
 ### Dependences
 * Unity
 * EnemyBullet
-# Models
+# Models(Folder)
 ## enemies
 Supposed to contain info about diffrent enemy types, right now empty - as of 08/12/21
 ## Score
@@ -17,7 +17,7 @@ Calculates score in background according to killed enemies, tracks current suppl
 Depends on DeadEnemies
 ## Player
 Sets some base values for player like health, shield and is responsible for keeping eye on supplies and xp
-## Scripts
+## Scripts(Folder)
 ### HealthBarHandler
 Deals with showing health bar, making health bar smaller when health is lost and is basis for health in playerController
 ### DeadEnemies
@@ -45,4 +45,5 @@ Just a mandatory list of all the menus.
 Responsible for opening opening upgrade menu and it's functionality.
 #### Dependencies
 * MenuManager
-### Hud
+### HUD
+Responsible for displaying health on screen
