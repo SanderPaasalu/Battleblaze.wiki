@@ -4,6 +4,7 @@
 Try to make this game in that time a unique indie game that people can come back to from time to time.
 
 # Models
-1. Big Bang Model
-2. RAD Model
-3. Iterative Model
+*  Big Bang Model we've been using so far
+1. Agile Model more planning, getting more done on shorter notice
+2. RAD Model would focus on more on building prototype and would allow us to make changes on fly
+3. Iterative Model more testing
