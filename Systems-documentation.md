@@ -14,7 +14,7 @@ Handles the tracking and changing of the player's inherent stats (health, shield
 - StatModifier
 
 ## Usage
-*This is where how you'd put how someone could use the system if they wanted to add health to the player, for example.*
+*This is where you'd put how someone could use the system if they wanted to add health to the player, for example.*
 
 ## Code
 
