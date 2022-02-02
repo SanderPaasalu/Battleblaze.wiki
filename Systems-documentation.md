@@ -40,7 +40,7 @@ StatModifier(float value, StatModType type, int order)
 
 `type` A custom enum (located in the same file) which tells the class if it's a flat numerical increase (`StatModType.Flat`) or a percentage increase (`StatModType.Percent`). ***Required***
 
-`order` Describes when this specific stat modifier should be calculated when it comes to the player's stats. This mainly plays a role when percentages are involved. Defaults to the order in which stat mod types are listed in the enum. ***Optional***
+`order` Describes when this specific stat modifier should be calculated. This mainly plays a role when percentages are involved. Defaults to the order in which stat mod types are listed in the enum. ***Optional***
 ```c#
 public enum StatModType
 {
