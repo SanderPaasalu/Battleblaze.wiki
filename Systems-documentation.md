@@ -1,3 +1,6 @@
+Documentation about the various back-end systems in the game. Intended to help give a better understanding of the code and how it all works together.
+
+
 # Player stats
 > Rome wasn't built in a day - Sun Tzu
 
