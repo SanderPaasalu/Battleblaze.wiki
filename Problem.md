@@ -1,1 +1,1 @@
-Unity changed it's collaboration to use platic SCM. Gonna have to look into using that or start using github fully. Temporarily gonna have to manually have members send changes they make to me and then I will make sure they work in the latest version.
+Unity changed it's collaboration to use platic SCM. Gonna have to look into using that or start using github fully. Temporarily gonna have to manually have members send changes they make to me and then I will make sure they work in the latest version. - Sander
