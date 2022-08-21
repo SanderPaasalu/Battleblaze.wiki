@@ -6,9 +6,15 @@ Tells player what game object it is. Initiates everything that player can do and
 * PlayerBullet deals with bullets
 ## enemyController
 Defines enemy, enemy health, cooldown between shots and bullets shot by enemy, where they are being shot towards(Player). When enemy gets hit  it is tracked and when health reaches 0 enemy gameobject is destroyed and GetDead from DeadEnemies is called.
+Gives enemies random movement point every 4 seconds.
 ### Dependences
 * Unity
 * EnemyBullet
+## SpawningController
+Sets spawn points for enemies and disasters.
+### Dependences
+* Unity
+* Spawner in Mainscene
 # Models(Folder)
 ## enemies
 Supposed to contain info about diffrent enemy types, right now empty - as of 08/12/21
